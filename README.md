@@ -1,4 +1,4 @@
-# Arup Group — Website Clone
+# Arup Group
 
 A Vue 3 + Vite single-page application replicating an Arup-style corporate
 site. Built as a portfolio project to demonstrate routing, responsive
@@ -60,17 +60,3 @@ shared data.
 | Routing | [Vue Router 4](https://router.vuejs.org/) (history mode) |
 | Styling | Scoped CSS + CSS custom properties (no preprocessor) |
 | Data | Local TypeScript modules (`src/data/`) + seeded RNG for workers |
-
----
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js **18+**
-- npm (or pnpm / yarn — adjust commands accordingly)
-
-### Installation
-
-```sh
-npm install
